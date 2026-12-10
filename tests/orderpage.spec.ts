@@ -35,12 +35,12 @@ test('Confirm the order', async ({ page, homePage, cartPage, orderPage }) => {
         orderData.creditCard,
         orderData.month,
         orderData.year
-    );
+    );      
 
     // Step 8: Click Purchase
     await orderPage.clickOnPurchaseButton();
 
     // Step 9: Verify purchase confirmation
-    await expect(page.getByText('Thank you for your purchase!')).toBeVisible();
+    await expect(page.getByText('Thank you for your purchasing!')).toBeVisible();
 
 });
