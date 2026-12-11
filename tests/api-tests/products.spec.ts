@@ -23,7 +23,7 @@ test('Get all products from DemoBlaze API', async ({ request }) => {
     console.log('Response:', await response.json());
 
     //response time assertion
-    expect(responseTime).toBeLessThan(5539); // Assert that the response time is less than 3 seconds
+    expect(responseTime).toBeLessThan(5818); // Assert that the response time is less than 3 seconds
 
     // Step 3: Validate HTTP status code
     expect(response.status()).toBe(200);

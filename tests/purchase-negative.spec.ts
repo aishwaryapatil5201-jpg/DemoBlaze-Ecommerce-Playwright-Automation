@@ -53,4 +53,3 @@ await Promise.all([
     await expect(page.getByText('Thank you for your purchase!')).not.toBeVisible();
 
 });
- 

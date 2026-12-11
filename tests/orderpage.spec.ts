@@ -41,6 +41,6 @@ test('Confirm the order', async ({ page, homePage, cartPage, orderPage }) => {
     await orderPage.clickOnPurchaseButton();
 
     // Step 9: Verify purchase confirmation
-    await expect(page.getByText('Thank you for your purchasing!')).toBeVisible();
+    await expect(page.getByText('Thank you for your purchase!')).toBeVisible();
 
 });
