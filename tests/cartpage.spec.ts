@@ -3,7 +3,7 @@ import { Cartpage } from '../pages/CartPage';
 
 test.describe('Cart Page Tests', () => {
 
-    test('Verify user can open cart and click Place Order', async ({ page }) => {
+    test('Verify user can open cart and click Placeorder', async ({ page }) => {
 
         // Navigate to application
         await page.goto('https://www.demoblaze.com/');
